@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0f172a; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; }
+#drum-machine { width: 360px; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 1.5rem; text-align: center; }
+h1 { margin: 0 0 1rem; font-size: 1.4rem; }
+#display { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 0.75rem; margin-bottom: 1rem; font-weight: 600; color: #38bdf8; min-height: 2.75rem; }
+.pad-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.drum-pad { padding: 1.25rem 0; background: #334155; color: #f8fafc; border: none; border-radius: 8px; font-size: 1.2rem; font-weight: 700; cursor: pointer; }
+.drum-pad:active, .drum-pad.playing { background: #0284c7; }
